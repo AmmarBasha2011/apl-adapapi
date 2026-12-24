@@ -1,0 +1,20 @@
+{
+  "name": "adapapi",
+  "package": "adapapi",
+  "version": "1.0.0",
+  "title": "مكتبة adapapi للغة APL",
+  "description": "مكتبة adapapi للغة APL. كلمات عربية للغة APL تلف حزمة adapapi.",
+  "entry": "adapapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adapapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adapapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adapapi"
+}
