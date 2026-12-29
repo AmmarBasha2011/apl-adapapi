@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة adapapi للغة APL
 
 مكتبة adapapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adapapi`.
